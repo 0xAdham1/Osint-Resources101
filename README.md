@@ -2,6 +2,7 @@
 
 Welcome to this curated collection of **Open Source Intelligence (OSINT)** tools and resources.  
 This list compiles practical, tested, and community-approved tools for digital investigations, cybersecurity, and research.
+
 ![Куᴧьᴛуᴩный Kᴀᴛᴀnis on TikTok](https://github.com/user-attachments/assets/48b145ca-a7d0-4630-9161-4ab0c7449086)
 
 ---
