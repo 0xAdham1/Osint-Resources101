@@ -450,7 +450,7 @@ These tools and techniques help minimize your digital footprint, protect your id
 
 ---
 
-**Pro Tip:**  
+**Tip:**  
 When conducting OSINT or threat intel across multiple networks, isolate your environments (physical or virtual) to prevent cross-contamination of data and personal identifiers.
 
 ---
