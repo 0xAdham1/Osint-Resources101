@@ -68,6 +68,7 @@ Used by investigators, cybersecurity professionals, and journalists, OSINT lever
 - Namechk
 - Holehe – Email registration detection
 - KnowEm – Brand and username search
+- https://usersearch.ai/ search usernames and emails with Ai 
 
 ### Social Media Analysis
 - Twint – Twitter data scraping
