@@ -2,6 +2,7 @@
 
 Welcome to this curated collection of **Open Source Intelligence (OSINT)** tools and resources.  
 This list compiles practical, tested, and community-approved tools for digital investigations, cybersecurity, and research.
+![Куᴧьᴛуᴩный Kᴀᴛᴀnis on TikTok](https://github.com/user-attachments/assets/48b145ca-a7d0-4630-9161-4ab0c7449086)
 
 ---
 
@@ -84,6 +85,10 @@ Used by investigators, cybersecurity professionals, and journalists, OSINT lever
   - CrossLinked – Employee enumeration
   - ScrapedIn – Profile scraper
   - LinkedIn API Explorer
+## some of random memes
+<img width="320" height="246" alt="image" src="https://github.com/user-attachments/assets/45b7adff-0864-49c7-8990-96b712d9d93f" />
+
+
 
 ### People Finder Databases
 - Pipl
@@ -187,6 +192,11 @@ Used by investigators, cybersecurity professionals, and journalists, OSINT lever
 - InVID & WeVerify
 - Forensically
 - JPEGSnoop
+
+"We are currently clean on OPSEC"
+
+"Godspeed to our Warriors."
+
 
 ### Video Verification
 - InVID
@@ -474,6 +484,7 @@ This list is reviewed regularly to ensure accuracy.
 **Last updated:** October 2025
 
 ---
+## remember don't get doxed by random skid from russia 🤓
 
 
 *Built by the MZEEN, for the community.*
