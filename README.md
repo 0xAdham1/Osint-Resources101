@@ -489,4 +489,4 @@ This list is reviewed regularly to ensure accuracy.
 ## remember don't get doxed by random skid from russia 🤓
 
 
-*Built by the MZEEN, for the community.*
+*Built by the 0xAdham, for the community.*
