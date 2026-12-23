@@ -148,6 +148,7 @@ Used by investigators, cybersecurity professionals, and journalists, OSINT lever
 ### Domain Research
 - Whois Lookup
 - WhoisXML API
+- WhoisFreaks
 - SecurityTrails
 - ViewDNS.info
 - DNSdumpster
